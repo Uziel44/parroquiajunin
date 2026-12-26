@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio · Parroquia Nuestra Señora del Rosario · Junín, Mendoza</title>
+  <meta name="description" content="Parroquia Nuestra Señora del Rosario de Junín, Mendoza. Horarios de misa, confesiones y secretaría y contacto.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231d1608'/%3E%3Cpath d='M32 14v36M21 26h22' stroke='%23c9a25a' stroke-width='5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#contenido" class="skip-link">Saltar al contenido</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="utility">
+      <div class="utility__inner">
+        <span class="utility__lema">"Comunidad de fe bajo el manto de Nuestra Señora del Rosario"</span>
+        <div class="utility__links">
+          <a href="https://wa.me/5492634214211" target="_blank" rel="noopener">☏ 263 421-4211</a>
+          <span class="utility__sep"></span>
+          <a href="https://www.instagram.com/nuestrasradelrosariojunin/" target="_blank" rel="noopener">◎ @nuestrasradelrosariojunin</a>
+        </div>
+      </div>
+    </div>
+    <div class="header__row">
+      <a href="#inicio" class="brand">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#a37f3e" aria-hidden="true"><circle cx="32" cy="32" r="30" stroke-width="1.5"/><circle cx="32" cy="32" r="25" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.1 7.86"/><path d="M32 15v34M22 26h20" stroke-width="2.5"/></svg>
+        <div class="brand__text">
+          <span class="brand__name">Parroquia del Rosario</span>
+          <span class="brand__sub">Junín · Mendoza</span>
+        </div>
+      </a>
+      <nav class="nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#inicio" class="nav__link is-active">Inicio</a></li>
+          <li class="nav__item has-dropdown"><button class="nav__link" aria-haspopup="true">Nosotros <span class="nav__caret" aria-hidden="true"></span></button><ul class="dropdown"><li><a href="#bienvenida" class="dropdown__link">Bienvenida</a></li><li><a href="#informacion" class="dropdown__link">Información general</a></li><li><a href="#comunidad" class="dropdown__link">Comunidad</a></li><li><a href="#celebracion" class="dropdown__link">La comunidad reunida</a></li></ul></li>
+          <li class="nav__item"><a href="#informacion" class="nav__link">Horarios</a></li>
+          <li class="nav__item has-dropdown"><button class="nav__link" aria-haspopup="true">Pastoral <span class="nav__caret" aria-hidden="true"></span></button><ul class="dropdown"><li><a href="#pastoral" class="dropdown__link">Áreas pastorales</a></li><li><a href="#comunidad" class="dropdown__link">Grupo Juvenil</a></li><li><a href="#comunidad" class="dropdown__link">Catequesis de Confirmación</a></li></ul></li>
+          <li class="nav__item"><a href="#patrona" class="nav__link">La Patrona</a></li>
+          <li class="nav__item"><a href="#contacto" class="nav__link">Contacto</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileDrawer"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mdrawer" data-lenis-prevent id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Menú de navegación" inert>
+    <div class="mdrawer__inner">
+      <div class="mdrawer__head">
+        <a href="#inicio" class="mdrawer__brand">
+          <svg viewBox="0 0 64 64" fill="none" stroke="#e6d3a8" aria-hidden="true"><circle cx="32" cy="32" r="30" stroke-width="1.5"/><circle cx="32" cy="32" r="25" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.1 7.86"/><path d="M32 15v34M22 26h20" stroke-width="2.5"/></svg>
+          <div><span class="mdrawer__name">Parroquia del Rosario</span><span class="mdrawer__sub">Junín · Mendoza</span></div>
+        </a>
+        <button class="mdrawer__close" id="menuClose" aria-label="Cerrar menú"><span></span><span></span></button>
+      </div>
+      <nav class="mdrawer__nav" aria-label="Menú móvil">
+        <a class="mlink" href="#inicio">Inicio</a>
+        <details class="maccordion"><summary>Nosotros</summary><ul><li><a href="#bienvenida">Bienvenida</a></li><li><a href="#informacion">Información general</a></li><li><a href="#comunidad">Comunidad</a></li><li><a href="#celebracion">La comunidad reunida</a></li></ul></details>
+        <a class="mlink" href="#informacion">Horarios</a>
+        <details class="maccordion"><summary>Pastoral</summary><ul><li><a href="#pastoral">Áreas pastorales</a></li><li><a href="#comunidad">Grupo Juvenil</a></li><li><a href="#comunidad">Catequesis de Confirmación</a></li></ul></details>
+        <a class="mlink" href="#patrona">La Patrona</a>
+        <a class="mlink" href="#contacto">Contacto</a>
+      </nav>
+      <div class="mdrawer__footer">
+        <div class="mdrawer__contact"><span>Sarmiento 47, Junín</span><span>WhatsApp 263 421-4211</span></div>
+        <a class="mdrawer__cta" href="https://wa.me/5492634214211" target="_blank" rel="noopener">Escribir a Secretaría</a>
+      </div>
+    </div>
+  </div>
+  <div class="mdrawer__backdrop" id="menuBackdrop"></div>
+
+  <main id="contenido">
+
+    <section class="hero" id="inicio">
+      <img src="07.jpg" alt="" class="hero__bg" aria-hidden="true">
+      <div class="hero__inner">
+        <span class="eyebrow">Parroquia Nuestra Señora del Rosario · Junín, Mendoza</span>
+        <h1 class="hero__title">Una parroquia viva,<br><em>al servicio de Junín</em></h1>
+        <p class="hero__lead">Somos la parroquia de Junín, en la Arquidiócesis de Mendoza. Te esperamos con las puertas abiertas para celebrar la fe en familia.</p>
+        <div class="hero__actions">
+          <a href="#informacion" class="btn btn-gold">Horarios de misa</a>
+          <a href="#contacto" class="btn btn-ghost-light">Cómo llegar</a>
+        </div>
+      </div>
+      <div class="hero__anniv" aria-hidden="true">
+        <span class="hero__anniv-num">7</span>
+        <div class="hero__anniv-txt">Fiesta patronal<span>7 de octubre</span></div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span class="hero__scroll-text">Desplazá para descubrir</span>
+        <span class="hero__scroll-wheel"><span class="hero__scroll-glow"></span><span class="hero__scroll-dot"></span></span>
+      </div>
+    </section>
+
+    <section class="welcome" id="bienvenida">
+      <div class="welcome__grid container">
+        <div class="welcome__portrait">
+          <div class="welcome__foto"><img src="06.jpg" alt="Sacerdote proclamando la Palabra durante una misa al aire libre" loading="lazy"></div>
+          <span class="welcome__badge">Bienvenidos</span>
+        </div>
+        <div class="welcome__copy">
+          <span class="divider"><span class="dot"></span></span>
+          <span class="eyebrow" style="display:block;margin-top:14px">Nuestra parroquia</span>
+          <h2 class="welcome__title">Una casa abierta para<br>el <em>caminar de la fe</em></h2>
+          <p class="welcome__lead">"Donde hay dos o tres reunidos en mi Nombre, yo estoy presente en medio de ellos." (Mt 18, 20)</p>
+          <p class="welcome__body">La parroquia es casa de encuentro, oración y comunidad. Niños, jóvenes, adultos y familias tienen aquí un lugar para crecer en la fe, recibir los sacramentos y ponerse al servicio de los demás.</p>
+          <div class="welcome__signature">
+            <span class="welcome__sig-line"></span>
+            <div><div class="welcome__sig-name">Ntra. Sra. del Rosario</div><div class="welcome__sig-role">Junín · Arquidiócesis de Mendoza</div></div>
+          </div>
+          <a href="https://whatsapp.com/channel/0029VajIY8WHLHQU631w5i1N" class="btn btn-gold" style="margin-top:34px" target="_blank" rel="noopener">Seguir nuestro canal</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="pillars" id="informacion">
+      <div class="container">
+        <div class="section-head">
+          <span class="divider"><span class="dot"></span></span>
+          <span class="eyebrow" style="display:block;margin-top:14px">Información general</span>
+          <h2>Te esperamos<br><em>en la casa del Señor</em></h2>
+          <p>Horarios de la sede parroquial. En fiestas y feriados pueden cambiar: consultá el canal de WhatsApp.</p>
+        </div>
+        <div class="tiles">
+          <a class="tile" href="#contacto">
+            <div><div class="tile__num">I</div><h3 class="tile__title">Santa Misa</h3><p class="tile__desc">Martes a sábado 20 h. Domingos 11:15 y 20 h.</p></div>
+            <span class="tile__link">Cómo llegar</span>
+          </a>
+          <a class="tile" href="#contacto">
+            <div><div class="tile__num">II</div><h3 class="tile__title">Confesiones</h3><p class="tile__desc">Miércoles de 18 a 20 h. Jueves de 10 a 12 h.</p></div>
+            <span class="tile__link">Cómo llegar</span>
+          </a>
+          <a class="tile" href="https://wa.me/5492634214211" target="_blank" rel="noopener">
+            <div><div class="tile__num">III</div><h3 class="tile__title">Secretaría</h3><p class="tile__desc">Martes a sábado de 9 a 12:30 h, en la sede parroquial.</p></div>
+            <span class="tile__link">Escribir</span>
+          </a>
+          <a class="tile" href="https://whatsapp.com/channel/0029VajIY8WHLHQU631w5i1N" target="_blank" rel="noopener">
+            <div><div class="tile__num">IV</div><h3 class="tile__title">Canal de WhatsApp</h3><p class="tile__desc">Avisos, celebraciones y novedades de la parroquia en tu teléfono.</p></div>
+            <span class="tile__link">Unirme</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="comunidad" id="comunidad">
+      <div class="container">
+        <div class="section-head">
+          <span class="divider"><span class="dot"></span></span>
+          <span class="eyebrow" style="display:block;margin-top:14px">Comunidad</span>
+          <h2>Las personas y los lugares<br><em>que dan vida a la fe</em></h2>
+        </div>
+      </div>
+      <div class="com-grid container">
+        <a class="com-card" href="#contacto">
+          <div class="com-card__pic"><img src="07.jpg" alt="Sede parroquial" loading="lazy"><div class="com-card__stat">7<small>misas por semana</small></div></div>
+          <div class="com-card__body"><h3 class="com-card__title">Sede parroquial</h3><p class="com-card__desc">El corazón de la comunidad, en Sarmiento 47, Junín.</p></div>
+          <span class="com-card__link">Ver ubicación</span>
+        </a>
+        <a class="com-card" href="https://wa.me/5492634214211" target="_blank" rel="noopener">
+          <div class="com-card__pic"><img src="08.jpg" alt="Los Barriales" loading="lazy"></div>
+          <div class="com-card__body"><h3 class="com-card__title">Los Barriales</h3><p class="com-card__desc">Comunidad de Los Barriales, que celebra junto a la parroquia.</p></div>
+          <span class="com-card__link">Consultar horarios</span>
+        </a>
+        <a class="com-card" href="https://www.instagram.com/jovenes_junin/" target="_blank" rel="noopener">
+          <div class="com-card__pic"><img src="05.jpg" alt="Grupo Juvenil" loading="lazy"></div>
+          <div class="com-card__body"><h3 class="com-card__title">Grupo Juvenil</h3><p class="com-card__desc">Grupo Juvenil Carlo Acutis: oración, encuentro y servicio entre jóvenes.</p></div>
+          <span class="com-card__link">Ver Instagram</span>
+        </a>
+        <a class="com-card" href="https://www.instagram.com/pcc.junin.mza/" target="_blank" rel="noopener">
+          <div class="com-card__pic"><img src="09.jpg" alt="Confirmación" loading="lazy"></div>
+          <div class="com-card__body"><h3 class="com-card__title">Confirmación</h3><p class="com-card__desc">PCC, Proceso Comunitario para la Confirmación: «De la Iglesia para la Iglesia».</p></div>
+          <span class="com-card__link">Ver Instagram</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="pastoral" id="pastoral">
+      <div class="container">
+        <div class="section-head section-head--light">
+          <span class="divider"><span class="dot"></span></span>
+          <span class="eyebrow eyebrow--light" style="display:block;margin-top:14px">Pastoral parroquial</span>
+          <h2>Servir, anunciar,<br><em>acompañar</em></h2>
+          <p>Distintas maneras de participar y de encontrar tu lugar en la comunidad.</p>
+        </div>
+      </div>
+      <div class="pastoral-grid container">
+        <article class="pcard"><h3 class="pcard__title">Liturgia</h3><p class="pcard__desc">La celebración de la Santa Misa, centro de la vida de la comunidad.</p><div class="pcard__meta">Celebración</div></article>
+        <article class="pcard"><h3 class="pcard__title">Reconciliación</h3><p class="pcard__desc">Un espacio para recibir el perdón y volver a empezar.</p><div class="pcard__meta">Miércoles y jueves</div></article>
+        <article class="pcard"><h3 class="pcard__title">Santo Rosario</h3><p class="pcard__desc">La oración de María, bajo cuyo nombre camina nuestra parroquia.</p><div class="pcard__meta">Oración</div></article>
+        <article class="pcard"><h3 class="pcard__title">Intenciones</h3><p class="pcard__desc">Anotá en Secretaría las intenciones por tus seres queridos.</p><div class="pcard__meta">Secretaría parroquial</div></article>
+        <article class="pcard"><h3 class="pcard__title">Confirmación</h3><p class="pcard__desc">Proceso Comunitario para la Confirmación.</p><div class="pcard__meta">PCC Junín</div></article>
+        <article class="pcard"><h3 class="pcard__title">Jóvenes</h3><p class="pcard__desc">Encuentros, novenas y misión de los jóvenes.</p><div class="pcard__meta">Grupo Carlo Acutis</div></article>
+        <article class="pcard"><h3 class="pcard__title">Misión</h3><p class="pcard__desc">Salir al encuentro y anunciar el Evangelio.</p><div class="pcard__meta">Misión parroquial</div></article>
+        <article class="pcard"><h3 class="pcard__title">Tiempos litúrgicos</h3><p class="pcard__desc">Adviento, Navidad y las fiestas de la Virgen vividas en comunidad.</p><div class="pcard__meta">Todo el año</div></article>
+      </div>
+    </section>
+
+    <section class="parroquias" id="contacto">
+      <div class="parroquias__grid container">
+        <div class="mapa-wrapper"><div id="home-map" data-lat="-33.1439132" data-lng="-68.4856703"></div></div>
+        <div>
+          <span class="divider"><span class="dot"></span></span>
+          <span class="eyebrow" style="display:block;margin-top:14px">Dónde estamos</span>
+          <h2 class="parroquias__title">Sarmiento 47,<br><em>Junín, Mendoza</em></h2>
+          <p class="parroquias__desc">Acercate al templo o escribinos por WhatsApp. La secretaría atiende de martes a sábado por la mañana.</p>
+          <div class="parroquias__count"><span class="parroquias__count-num">7</span><span class="parroquias__count-lbl">Misas cada semana en la sede</span></div>
+          <div class="parroquias__list">
+            <div class="parroquias__item"><span class="parroquias__num">01</span><h3 class="parroquias__name">Santa Misa</h3><span class="parroquias__loc">Mar a sáb · 20 h</span></div>
+            <div class="parroquias__item parroquias__item--featured"><span class="parroquias__num">02</span><h3 class="parroquias__name">Santa Misa del domingo</h3><span class="parroquias__loc">11:15 y 20 h</span></div>
+            <div class="parroquias__item"><span class="parroquias__num">03</span><h3 class="parroquias__name">Confesiones</h3><span class="parroquias__loc">Mié 18–20 · Jue 10–12</span></div>
+            <div class="parroquias__item"><span class="parroquias__num">04</span><h3 class="parroquias__name">Secretaría</h3><span class="parroquias__loc">Mar a sáb · 9–12:30</span></div>
+          </div>
+          <div class="pironio__ctas" style="margin-top:32px">
+            <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&query=Parroquia+Nuestra+Se%C3%B1ora+del+Rosario+Sarmiento+47+Jun%C3%ADn+Mendoza" target="_blank" rel="noopener">Cómo llegar</a>
+            <a class="btn btn-ghost-dark" href="https://wa.me/5492634214211" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="santuarios" id="celebracion">
+      <div class="container">
+        <div class="section-head">
+          <span class="divider"><span class="dot"></span></span>
+          <span class="eyebrow" style="display:block;margin-top:14px">La comunidad reunida</span>
+          <h2>Celebrar <em>juntos<br>como familia</em></h2>
+        </div>
+        <div class="santuarios__img"><img src="08.jpg" alt="Fieles reunidos en la calle durante una misa de la parroquia" loading="lazy"></div>
+        <div class="santuarios__ctas">
+          <a href="#informacion" class="btn btn-gold">Ver horarios</a>
+          <a href="https://www.instagram.com/nuestrasradelrosariojunin/" class="btn btn-ghost-dark" target="_blank" rel="noopener">Ver más fotos</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="pironio" id="patrona">
+      <div class="pironio__inner container">
+        <div class="pironio__img-wrap">
+          <div class="pironio__img" style="background-image:url(05.jpg)" role="img" aria-label="Imagen de la Virgen María en una celebración parroquial">
+            <div class="pironio__year-seal">
+              <span class="pironio__year-b">Fiesta</span><span class="pironio__year-year">Octubre</span><span class="pironio__year-n">7</span>
+            </div>
+          </div>
+          <div class="pironio__ribbon">"Dios te salve, María, llena eres de gracia, el Señor es contigo."</div>
+        </div>
+        <div>
+          <span class="divider"><span class="dot"></span></span>
+          <span class="eyebrow" style="display:block;margin-top:14px">Nuestra patrona</span>
+          <h2 class="pironio__title">Nuestra Señora<br><em>del Rosario</em></h2>
+          <p class="pironio__lead">Cada 7 de octubre la Iglesia celebra a la Virgen del Rosario, patrona de nuestra parroquia.</p>
+          <p class="pironio__body">El Rosario es una oración sencilla y profunda: con María recorremos los misterios de la vida de Jesús. La tradición la une a Santo Domingo de Guzmán, y la fiesta del 7 de octubre recuerda la victoria de Lepanto en 1571, atribuida a su intercesión.</p>
+          <blockquote class="pironio__quote"><p>"Hagan todo lo que él les diga."</p><cite>María en las bodas de Caná · Jn 2, 5</cite></blockquote>
+          <div class="pironio__ctas" style="margin-top:36px">
+            <a href="#informacion" class="btn btn-gold">Rezar con nosotros</a>
+            <a href="https://whatsapp.com/channel/0029VajIY8WHLHQU631w5i1N" class="btn btn-ghost-dark" target="_blank" rel="noopener">Novedades de la fiesta</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="guia" id="guia">
+      <div class="container">
+        <div class="guia__grid">
+          <div>
+            <span class="divider"><span class="dot"></span></span>
+          <span class="eyebrow" style="display:block;margin-top:14px">Directorio</span>
+            <h2 class="guia__title">Guía<br><em>Parroquial</em></h2>
+            <p class="guia__sub">Buscá horarios, grupos y formas de contacto de la parroquia.</p>
+            <a class="btn btn-gold" style="margin-top:30px" href="https://wa.me/5492634214211" target="_blank" rel="noopener">Consultar a Secretaría</a>
+          </div>
+          <div class="guia__card">
+            <div class="guia__card-head"><span class="guia__card-label">Búsqueda rápida</span><span class="guia__card-total" id="guia-total"></span></div>
+            <form class="guia__search" id="guia-form" role="search">
+              <svg class="guia__search-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input type="text" id="guia-q" placeholder="Misa, confesiones, jóvenes…" aria-label="Buscar en la guía" autocomplete="off">
+              <button type="submit" class="guia__search-btn">Buscar</button>
+            </form>
+            <div class="guia__chips" id="guia-chips">
+              <button class="guia__chip active" data-tipo="">Todos</button>
+              <button class="guia__chip" data-tipo="horario">Horarios</button>
+              <button class="guia__chip" data-tipo="grupo">Grupos</button>
+              <button class="guia__chip" data-tipo="contacto">Contacto</button>
+            </div>
+            <div data-lenis-prevent id="guia-results" aria-live="polite"></div>
+            <div class="guia__card-foot"><span id="guia-count"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top container">
+      <div>
+        <svg class="footer__logo" width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#f6efe2" aria-hidden="true"><circle cx="32" cy="32" r="30" stroke-width="1.5"/><circle cx="32" cy="32" r="25" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.1 7.86"/><path d="M32 15v34M22 26h20" stroke-width="2.5"/></svg>
+        <p class="footer__brand-name">Parroquia Ntra. Sra. del Rosario</p>
+        <p class="footer__brand-patron">Junín · Mendoza</p>
+        <p class="footer__desc">Comunidad parroquial de la Arquidiócesis de Mendoza al servicio de las familias de Junín.</p>
+        <div class="footer__socials">
+          <a href="https://www.instagram.com/nuestrasradelrosariojunin/" class="footer__social" aria-label="Instagram" target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg></a>
+          <a href="https://whatsapp.com/channel/0029VajIY8WHLHQU631w5i1N" class="footer__social" aria-label="Canal de WhatsApp" target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21l1.7-4.9A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 9c0 3 3 6 6 6l1.2-1.4-2.2-1-1 1c-1.2-.5-2.1-1.4-2.6-2.6l1-1-1-2.2z"/></svg></a>
+        </div>
+      </div>
+      <div><h4 class="footer__col-label">Nosotros</h4><ul class="footer__col-list"><li><a href="#bienvenida">Bienvenida</a></li><li><a href="#comunidad">Comunidad</a></li><li><a href="#patrona">Nuestra patrona</a></li></ul></div>
+      <div><h4 class="footer__col-label">Pastoral</h4><ul class="footer__col-list"><li><a href="#pastoral">Liturgia</a></li><li><a href="#comunidad">Confirmación</a></li><li><a href="#comunidad">Grupo Juvenil</a></li><li><a href="#pastoral">Misión</a></li></ul></div>
+      <div><h4 class="footer__col-label">Horarios</h4><ul class="footer__col-list"><li><a href="#informacion">Misas</a></li><li><a href="#informacion">Confesiones</a></li><li><a href="#informacion">Secretaría</a></li></ul></div>
+      <div class="footer__contact">
+        <h4 class="footer__col-label">Contacto</h4>
+        <address><p>Sarmiento 47</p><p>Junín, Mendoza</p><p>Argentina</p></address>
+        <div class="footer__contact-links"><a href="https://wa.me/5492634214211" target="_blank" rel="noopener">WhatsApp 263 421-4211</a><a href="https://www.instagram.com/nuestrasradelrosariojunin/" target="_blank" rel="noopener">Instagram</a></div>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <p class="footer__copy">© <span id="anio">2026</span> Parroquia Nuestra Señora del Rosario · Junín</p>
+      <nav class="footer__legal"><a href="#inicio">Volver arriba ↑</a></nav>
+    </div>
+  </footer>
+
+  <a class="whatsapp-fab" href="https://wa.me/5492634214211" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a la parroquia"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-4.9A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 9c0 3 3 6 6 6l1.2-1.4-2.2-1-1 1c-1.2-.5-2.1-1.4-2.6-2.6l1-1-1-2.2z"/></svg></a>
+  <button class="scroll-top" type="button" aria-label="Volver arriba">↑</button>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
